@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <header id="home">
+        <h1>Kalpana patel</h1>
+        <p>BSc IT Student</p>
+      </header>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>
+          Hi I’m Kalpana Patel a third year BSC.IT student who loves learning
+          new tech every single day. I’m currently building projects in web
+          development and recently started exploring AI after attending an AI
+          workshop at Mumbai. I am improving my problem solving skills and
+          actively building my portfolio and looking for internships where I can
+          learn contribute and grow. I am working hard on my communication and
+          confidence and I’m super committed to building a strong career in
+          Tech. Always open to connecting, learning and new opportunities
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="card-container">
+        <div class="skill-card">
+          <img src="images/html.jpg" alt="HTML logo" />
+          <span>HTML</span>
+        </div>
+        <div class="skill-card">
+          <img src="images/css.jpg" alt="CSS logo" />
+          <span>CSS</span>
+        </div>
+        <div class="skill-card">
+          <img src="images/javascript.jpg" alt="JavaScript logo" />
+          <span>JavaScript</span>
+        </div>
+        <div class="skill-card">
+          <img src="images/sql.jpg" alt="SQL logo" />
+          <span>SQL</span>
+        </div>
+        <div class="skill-card">
+          <img src="images/gihub.jpg" alt="GitHub logo" />
+          <span>GitHub</span>
+        </div>
+        <div class="skill-card">
+          <img src="images/reactjs.jpg" alt="React logo" />
+          <span>React</span>
+        </div>
+        <div class="skill-card">
+          <img
+            src="images/python.jpg"
+            alt="Python logo"
+            onerror="this.style.display = 'none'"
+          />
+          <span>Python</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="card-container project-cards">
+        <div class="project-card">
+          <h2>Version Control System</h2>
+          <p>
+            A MERN based Github replica with custom version control implemented
+            from scratch.
+          </p>
+        </div>
+        <div class="project-card">
+          <h2>Responsive card blog</h2>
+          <p>A static responsive web page</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume">
+      <h2>Resume</h2>
+      <div class="card">
+        <a href="cv_pdf/kalpana_cv.pdf" download class="btn">Download Resume</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card contact-card">
+        <p>
+          Email:
+          <a
+            href="mailto:kalpanapatel8340@gmail.com"
+            onclick="
+              window.open(
+                'https://mail.google.com/mail/?view=cm&fs=1&to=kalpanapatel8340@gmail.com',
+                '_blank',
+              );
+              return false;
+            "
+            target="_blank"
+            rel="noopener"
+            >kalpanapatel8340@gmail.com</a
+          >
+        </p>
+        <p>
+          LinkedIn:
+          <a
+            href="https://www.linkedin.com/in/kalpana-patel-455b99388"
+            target="_blank"
+            rel="noopener"
+            class="social-link"
+          >
+            <img
+              src="images/linkedin.jpg"
+              alt="LinkedIn icon"
+              width="24"
+              height="24"
+            />
+          </a>
+        </p>
+        <p>
+          GitHub:
+          <a
+            href="https://github.com/katcreate-dot"
+            target="_blank"
+            rel="noopener"
+            class="social-link"
+          >
+            <img
+              src="images/gihub.jpg"
+              alt="GitHub icon"
+              width="38"
+              height="26"
+            />
+          </a>
+        </p>
+      </div>
+    </section>
+  </body>
+</html>
